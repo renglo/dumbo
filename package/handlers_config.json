@@ -1,5 +1,6 @@
 {
   "handlers": {
+    "ping": "dumbo.handlers.ping.Ping",
     "dumbo_onboardings": "dumbo.handlers.dumbo_onboardings.DumboOnboardings",
     "fetch_exchange_rates": "dumbo.handlers.fetch_exchange_rates.FetchExchangeRates",
     "fetch_hacker_news": "dumbo.handlers.fetch_hacker_news.FetchHackerNews",
